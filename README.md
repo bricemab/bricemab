@@ -1,11 +1,11 @@
-<a href="https://www.bricemab.ch">
+<p><a href="https://www.bricemab.ch">
   <picture>
     <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="images/banner-still-dark.webp">
     <source media="(prefers-reduced-motion: reduce)" srcset="images/banner-still-light.webp">
     <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.webp">
     <img src="images/banner-light.webp" width="846" alt="Sites, boutiques et applis, en Valais. Un ordinateur et un téléphone montrent See.U, Pli, Planning Nurse et PickableAI.">
   </picture>
-</a>
+</a></p>
 
 **Développeur web et mobile à Conthey, en Valais.** Je conçois, je code et j'héberge mes projets de bout en bout, de la première maquette à la mise en ligne.
 
